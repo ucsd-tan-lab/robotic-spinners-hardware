@@ -1,0 +1,13 @@
+Comment,Designator,Footprint,LCSC Part #
+47uF,C1,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,
+0.1uF,"C2,C3,C4,C6",Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,
+10uF,C5,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,
+1uF,C7,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,
+Conn_01x03,J_FAN1,TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-03P_1x03_P5.00mm,
+Conn_01x06,J_JST1,Connector_JST:JST_GH_BM06B-GHS-TBT_1x06-1MP_P1.25mm_Vertical,
+Conn_01x06,"J_MPU6050,J_MPU_SUPPORT1",Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical,
+Conn_01x02,J_PWR1,TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm,
+Conn_01x15,"NANO_LEFT1,NANO_RIGHT1",Connector_PinSocket_2.54mm:PinSocket_1x16_P2.54mm_Vertical,
+SW_SPDT,SW1,Custom-Switch:Switch_Toggle_SPDT_SS12F15,
+L293D,U1,Package_DIP:DIP-16_W7.62mm,
+R-78E5.0-0.5,U2,R-78E5.0-0.5:R-78E_0.5_RCP,

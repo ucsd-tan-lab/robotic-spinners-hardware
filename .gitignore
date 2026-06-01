@@ -11,3 +11,4 @@ fp-info-cache
 fab/
 *.pos
 *.csv
+!Main-Board_BOM_JLCPCB.csv
