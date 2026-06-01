@@ -1,0 +1,13 @@
+*.kicad_prl
+_autosave-*
+
+*-backups/
+*.kicad_*-bak
+
+*.lck
+
+fp-info-cache
+
+fab/
+*.pos
+*.csv

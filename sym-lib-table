@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "2026-03-31_03-58-54")(type "KiCad")(uri "${KIPRJMOD}/R-78E5.0-0.5-Buck-Converter/schematic.kicad_sym")(options "")(descr ""))
+)

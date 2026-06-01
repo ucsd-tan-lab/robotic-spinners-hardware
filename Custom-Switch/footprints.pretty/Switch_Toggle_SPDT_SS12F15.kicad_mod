@@ -101,8 +101,8 @@
 	)
 	(pad "1" thru_hole roundrect
 		(at -3 1.1)
-		(size 2.4 1.26)
-		(drill oval 1.8 0.66)
+		(size 2.6 1.26)
+		(drill oval 2 0.66)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.15)
@@ -110,8 +110,8 @@
 	)
 	(pad "2" thru_hole roundrect
 		(at 0 1.1)
-		(size 2.4 1.26)
-		(drill oval 1.8 0.66)
+		(size 2.6 1.26)
+		(drill oval 2 0.66)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.15)
@@ -119,8 +119,8 @@
 	)
 	(pad "3" thru_hole roundrect
 		(at 3 1.1)
-		(size 2.4 1.26)
-		(drill oval 1.8 0.66)
+		(size 2.6 1.26)
+		(drill oval 2 0.66)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.15)
